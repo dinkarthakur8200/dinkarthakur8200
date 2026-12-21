@@ -1,30 +1,27 @@
-# 👋 Hi, I'm Dinkar Thakur (@dinkarthakur8200)
+# 👋 Hi, I'm Dinkar Thakur
 
-### 💻 Aspiring Full-Stack Developer | Computer Science Enthusiast
+### 💻 Aspiring Software Developer | BCA Student
 
-I'm a BCA student passionate about programming, software development, and exploring new technologies. Currently focused on strengthening my development skills through continuous learning and hands-on projects.
+I'm passionate about programming, problem-solving, and building software. Currently learning, experimenting with new technologies, and developing projects to grow as a developer.
 
-### 🚀 What I'm Up To
+- 🌱 Learning **Java, DSA, Spring Boot & Full-Stack Development**
+- ☁️ Exploring **Cloud Computing & Backend Engineering**
+- 🔭 Building projects and improving through hands-on experience
+- 💞️ Open to collaborating on **Full-Stack & Backend projects**
 
-- 🌱 Learning **Java, Data Structures & Algorithms, and Full-Stack Web Development**.
-- ☁️ Exploring **Cloud Computing** and backend technologies.
-- 🔭 Building projects to turn ideas into practical applications.
-- 🧠 Improving problem-solving skills through consistent coding practice.
-- 💞️ Open to collaborating on projects related to **Full-Stack and Backend Development**.
+### 🛠️ Tech Stack
 
-### 🛠️ Technologies & Tools
+**Languages:** Java · JavaScript · Python  
+**Frontend:** HTML · CSS · React.js  
+**Backend:** Node.js · Express.js · Spring Boot  
+**Database:** MongoDB · MySQL  
+**Tools:** Git · GitHub · VS Code
 
-- **Languages:** Java, JavaScript, Python
-- **Frontend:** HTML, CSS, React.js
-- **Backend:** Node.js, Express.js, Spring Boot
-- **Database:** MongoDB, MySQL
-- **Tools:** Git, GitHub, VS Code
-
-### 📫 Connect With Me
+### 🤝 Connect With Me
 
 - GitHub: [@dinkarthakur8200](https://github.com/dinkarthakur8200)
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/dinkar-thakur-1a1710245/)
 
 ---
 
-⭐ *Learning every day, building consistently, and growing one commit at a time.*
+⭐ *Learning. Building. Improving. One commit at a time.*
